@@ -30,5 +30,6 @@ b = lire_entier("Entrez le deuxième nombre entier :")
 # Calculer puis afficher les résultats
 pgcd = calculer_pgcd(a,b)
 ppcm = calculer_ppcm(a,b)
+print("Nombres saisis :", a, "et", b)
 print("Le PGCD est :",pgcd)
 print("Le PPCM est :",ppcm)
